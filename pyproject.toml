@@ -1,5 +1,5 @@
 [project]
-name = "mcp-caiyun-weather"
+name = "iflow-mcp_caiyunapp_mcp-caiyun-weather"
 version = "0.1.1"
 description = "Caiyun Weather MCP Server"
 readme = "README.md"
@@ -13,7 +13,7 @@ authors = [
     { name = "tssujt", email = "xujiawei@caiyunapp.com" },
     { name = "caiyunapp", email = "oss@caiyunapp.com" },
 ]
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 dependencies = [
     "httpx>=0.28.1",
     "mcp[cli]>=1.5.0",
@@ -39,3 +39,6 @@ dev = [
     "pytest-asyncio>=0.23.0",
     "pytest-cov>=4.1.0",
 ]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_caiyun_weather"]
